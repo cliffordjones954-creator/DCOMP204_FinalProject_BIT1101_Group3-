@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Submit a job or internship opportunity to SierraWork for verification."
+  />
+  <title>Submit an Opportunity | SierraWork</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Podkova:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <link rel="stylesheet" href="Contact Us.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="Contact Us.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" aria-label="SierraWork home">
+      <img class="brand__logo" src="./Contact Us'  images/SierraWork Logo.png" alt="" />
+      <span class="brand__copy">
+        <span class="brand__name">Sierra<span>Work</span></span>
+        <span class="brand__tagline">Verified Opportunities for a Brighter Future</span>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
+
+    <nav class="navigation" id="main-navigation" aria-label="Main navigation">
+      <a href="index.html"><i class="bi bi-house-door-fill" aria-hidden="true"></i> Home</a>
+      <a href="Job Listings.html"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> Job Listings</a>
+      <a href="About Us.html"><i class="bi bi-info-circle-fill" aria-hidden="true"></i> About Us</a>
+      <a class="navigation__contact" href="Contact Us.html">
+        <i class="bi bi-envelope-fill" aria-hidden="true"></i> Contact Us
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="eyebrow">Build brighter opportunities</p>
+        <h1 id="hero-title">Have an <span>Opportunity</span> to Share</h1>
+        <div class="hero__underline" aria-hidden="true"></div>
+        <p class="hero__description">
+          Companies and organizations can contact us to submit a job or
+          internship opportunity for verification. We’ll review the details
+          and get back to you as soon as possible.
+        </p>
+      </div>
+    </section>
+
+    <section class="form-card" aria-labelledby="form-title">
+      <div class="form-card__heading">
+        <div class="send-icon" aria-hidden="true">
+        <img src="./Contact Us'  images/Send icon.png" alt="" />
+        </div>
+        <div class="form-card__heading-copy">
+          <h2 id="form-title">Submit an Opportunity</h2>
+          <p>Fill in the form below with the details of the job or internship opportunity you would like to share.</p>
+        </div>
+        <i class="bi bi-briefcase-fill form-card__watermark" aria-hidden="true"></i>
+      </div>
+
+      <form id="opportunity-form">
+        <div class="form-grid">
+          <div class="field field--company">
+            <label for="company">
+              <i class="bi bi-buildings-fill" aria-hidden="true"></i>
+              Company Name <span>*</span>
+            </label>
+            <input id="company" name="company" type="text" placeholder="Enter company name" required />
+          </div>
+
+          <div class="field field--representative">
+            <label for="representative">
+              <i class="bi bi-person-fill" aria-hidden="true"></i>
+              Representative Name <span>*</span>
+            </label>
+            <input id="representative" name="representative" type="text" placeholder="Enter your name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              Email Address <span>*</span>
+            </label>
+            <input id="email" name="email" type="email" placeholder="Enter your email address" required />
+          </div>
+
+          <div class="field">
+            <label for="type">
+              <i class="bi bi-grid-fill" aria-hidden="true"></i>
+              Opportunity Type <span>*</span>
+            </label>
+            <select id="type" name="type" required>
+              <option value="" selected disabled>Select type</option>
+              <option value="job">Job</option>
+              <option value="internship">Internship</option>
+              <option value="volunteer">Volunteer</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="job-title">
+              <i class="bi bi-briefcase-fill" aria-hidden="true"></i>
+              Job Title <span>*</span>
+            </label>
+            <input id="job-title" name="job-title" type="text" placeholder="Enter job title" required />
+          </div>
+
+          <div class="field field--message">
+            <label for="message">
+              <i class="bi bi-chat-left-dots-fill" aria-hidden="true"></i>
+              Message / Details <span>*</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Provide any additional information (e.g. requirements, deadline, duration, etc)"
+              required
+            ></textarea>
+          </div>
+        </div>
+
+        <button class="submit-button" type="submit">
+          Submit <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </button>
+
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__top">
+      <a class="brand brand--footer" href="#" aria-label="SierraWork home">
+        <img class="brand__logo" src="./Contact Us'  images/SierraWork Logo.png" alt="" />
+        <span class="brand__copy">
+          <span class="brand__name">Sierra<span>Work</span></span>
+          <span class="brand__tagline">Verified Opportunities for a Brighter Future</span>
+        </span>
+      </a>
+
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" aria-label="Facebook"><img src="./Contact Us'  images/dashicons_facebook-alt.svg" alt="Facebook" /></a>
+        <a href="#" aria-label="LinkedIn"><img src="./Contact Us'  images/basil_linkedin-solid.png" alt="LinkedIn" /></a>
+        <a href="#" aria-label="X"><img src="./Contact Us'  images/bi_twitter-x.png" alt="X" /></a>
+        <a href="#" aria-label="YouTube"><img src="./Contact Us'  images/akar-icons_youtube-fill.png" alt="YouTube" /></a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 SierraWork. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
