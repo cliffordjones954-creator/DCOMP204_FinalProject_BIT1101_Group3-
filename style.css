@@ -118,8 +118,14 @@ button {
   object-fit: contain;
 }
 
-.nav-link.active {
+/* .nav-link.active {
   padding-inline: 24px;
+  color: var(--white);
+  background: var(--navy);
+} */
+
+.nav-link:hover,
+.nav-link.active {
   color: var(--white);
   background: var(--navy);
 }
