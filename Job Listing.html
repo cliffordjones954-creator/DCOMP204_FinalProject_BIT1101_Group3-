@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f0f1ff">
+  <title>Job Listings — SierraWork</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Podkova:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Job Listing.css">
+  <script src="Job Listing.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand"  aria-label="SierraWork home">
+        <img class="brand-logo" src="Job Listing-images/Logo 1.png" alt="SierraWork Logo">
+        <span class="brand-copy">
+          <span class="brand-name">Sierra<span>Work</span></span>
+          <span class="brand-tagline">Verified Opportunities for a Brighter Future</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
+        <span></span>
+        <span class="menu-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+
+      <div class="nav-links" id="main-menu">
+        <a class="nav-link" href="index.html">
+          <img src="Job Listing-images/fa-solid_home.png" alt="">
+          <span>Home</span>
+        </a>
+        <a class="nav-link active" href="Job Listing.html" aria-current="page">
+          <img src="Job Listing-images/ix_work-case-filled.png" alt="">
+          <span>Job Listings</span>
+        </a>
+        <a class="nav-link" href="About Us.html">
+          <img src="Job Listing-images/fluent_info-16-filled.png" alt="">
+          <span>About Us</span>
+        </a>
+        <a class="nav-link" href="Contact Us.html">
+          <img src="Job Listing-images/clarity_email-solid (1).png" alt="">
+          <span>Contact Us</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-label">
+          <span class="search-symbol" aria-hidden="true"></span>
+          Find Your Next Opportunity
+        </p>
+        <h1 id="hero-title">Job <span>Listings</span></h1>
+        <span class="hero-rule" aria-hidden="true"></span>
+        <p class="hero-description">
+          Discover verified internship, full-time and part-time opportunities
+          from trusted organisations in Sierra Leone.
+        </p>
+      </div>
+    </section>
+
+    <section class="listing-controls" aria-label="Filter job listings">
+      <div class="filter-tabs" role="group" aria-label="Job type">
+        <button class="filter-tab active" type="button" data-filter="all" aria-pressed="true">
+          <span class="tab-icon grid-icon" aria-hidden="true"></span> All
+        </button>
+        <button class="filter-tab" type="button" data-filter="internship" aria-pressed="false">
+          <img src="Job Listing-images/maki_college.png" alt=""> Internships
+        </button>
+        <button class="filter-tab" type="button" data-filter="full-time" aria-pressed="false">
+          <img src="Job Listing-images/Group (1).png" alt=""> Full-Time Jobs
+        </button>
+        <button class="filter-tab" type="button" data-filter="part-time" aria-pressed="false">
+          <img src="Job Listing-images/boxicons_clock-3-filled.png" alt=""> Part-Time Jobs
+        </button>
+      </div>
+
+      <label class="location-control">
+        <img src="Job Listing-images/at-icons_location.png" alt="">
+        <select id="location-filter" aria-label="Filter by location">
+          <option value="all">All Location</option>
+          <option value="freetown">Freetown</option>
+          <option value="bo">Bo</option>
+          <option value="magburaka">Magburaka</option>
+        </select>
+      </label>
+
+      <label class="search-control">
+        <span class="search-symbol" aria-hidden="true"></span>
+        <input id="job-search" type="search" placeholder="Search by job title or company..." aria-label="Search by job title or company">
+      </label>
+    </section>
+
+    <section class="jobs-panel" id="opportunities" aria-labelledby="jobs-heading">
+   
+
+      <p class="results-message" id="results-message" aria-live="polite"></p>
+
+      <div class="job-list" id="job-list">
+        <article class="job-card" data-category="internship" data-location="freetown" data-date="20261020">
+          <div class="job-image">
+            <img class="company-photo" src="Job Listing-images/image 1 (5).png" alt="Orange Digital Center building">
+            <img class="company-logo" src="Job Listing-images/Orange_logo 1.png" alt="Orange logo">
+          </div>
+          <div class="job-info">
+            <h3>Marketing Intern</h3>
+            <div class="job-meta">
+              <span><img src="Job Listing-images/at-icons_location (1).png" alt=""> Freetown</span>
+              <span><img src="Job Listing-images/bxs_calendar.png" alt=""> Deadline: Oct. 20, 2026</span>
+            </div>
+            <p>Support the marketing team in creating and managing digital content, assisting with campaigns and research...</p>
+          </div>
+          <div class="job-actions">
+            <span class="verified-badge"><span aria-hidden="true">✓</span> Verified Opportunity</span>
+            <button class="details-button" type="button" data-job="Marketing Intern at Orange Sierra Leone">
+             <a href="Orange.html">View details</a> <span aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="job-card" data-category="full-time" data-location="bo" data-date="20261025">
+          <div class="job-image">
+            <img class="company-photo" src="Job Listing-images/image 2.png" alt="Sierra Leone Commercial Bank building">
+            <img class="company-logo" src="Job Listing-images/image 7.png" alt="SLCB logo">
+          </div>
+          <div class="job-info">
+            <h3>IT Support Officer</h3>
+            <div class="job-meta">
+              <span><img src="Job Listing-images/at-icons_location (1).png" alt=""> Bo</span>
+              <span><img src="Job Listing-images/bxs_calendar.png" alt=""> Deadline: Oct. 25, 2026</span>
+            </div>
+            <p>Provide technical support, troubleshoot issues and assist with system maintenance...</p>
+          </div>
+          <div class="job-actions">
+            <span class="verified-badge"><span aria-hidden="true">✓</span> Verified Opportunity</span>
+            <button class="details-button" type="button" data-job="IT Support Officer at S.L.C.B">
+              View details <span aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="job-card" data-category="internship" data-location="freetown" data-date="20261018">
+          <div class="job-image">
+            <img class="company-photo" src="Job Listing-images/image 3 (1).png" alt="NP Group Limited building">
+            <img class="company-logo" src="Job Listing-images/image 8.png" alt="NP Group logo">
+          </div>
+          <div class="job-info">
+            <h3>Project Assistant (Internship)</h3>
+            <div class="job-meta">
+              <span><img src="Job Listing-images/at-icons_location (1).png" alt=""> Freetown</span>
+              <span><img src="Job Listing-images/bxs_calendar.png" alt=""> Deadline: Oct. 18, 2026</span>
+            </div>
+            <p>Assist in project coordination, data management and documentation activities...</p>
+          </div>
+          <div class="job-actions">
+            <span class="verified-badge"><span aria-hidden="true">✓</span> Verified Opportunity</span>
+            <button class="details-button" type="button" data-job="Project Assistant Internship at NP Group">
+              View details <span aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="job-card" data-category="internship" data-location="magburaka" data-date="20261030">
+          <div class="job-image">
+            <img class="company-photo" src="Job Listing-images/Vector (3).png" alt="Agricultural field at sunset">
+            <img class="company-logo" src="Job Listing-images/image 9.png" alt="Feed Salone logo">
+          </div>
+          <div class="job-info">
+            <h3>Agricultural Intern</h3>
+            <div class="job-meta">
+              <span><img src="Job Listing-images/at-icons_location (1).png" alt=""> Magburaka</span>
+              <span><img src="Job Listing-images/bxs_calendar.png" alt=""> Deadline: Oct. 30, 2026</span>
+            </div>
+            <p>Support farm operations, data collection and reporting for ongoing agricultural projects...</p>
+          </div>
+          <div class="job-actions">
+            <span class="verified-badge"><span aria-hidden="true">✓</span> Verified Opportunity</span>
+            <button class="details-button" type="button" data-job="Agricultural Intern at Feed Salone">
+              View details <span aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="job-card" data-category="full-time" data-location="freetown" data-date="20261022">
+          <div class="job-image">
+            <img class="company-photo" src="Job Listing-images/Vector (4).png" alt="National Youth Commission building">
+            <img class="company-logo" src="Job Listing-images/image 10.png" alt="National Youth Commission logo">
+          </div>
+          <div class="job-info">
+            <h3>Administrative Intern</h3>
+            <div class="job-meta">
+              <span><img src="Job Listing-images/at-icons_location (1).png" alt=""> Freetown</span>
+              <span><img src="Job Listing-images/bxs_calendar.png" alt=""> Deadline: Oct. 22, 2026</span>
+            </div>
+            <p>Assist with office administration, record keeping and supporting programme activities...</p>
+          </div>
+          <div class="job-actions">
+            <span class="verified-badge"><span aria-hidden="true">✓</span> Verified Opportunity</span>
+            <button class="details-button" type="button" data-job="Administrative Intern at NAYCOM">
+              View details <span aria-hidden="true">⟶</span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <h3>No matching opportunities</h3>
+        <p>Try changing your search or filters.</p>
+      </div>
+
+      <nav class="pagination" aria-label="Job listing pages">
+        <button type="button" class="page-button page-previous" aria-label="Previous page" disabled>‹</button>
+        <button type="button" class="page-button current-page" aria-current="page">1</button>
+        <button type="button" class="page-button page-next" aria-label="Next page" disabled>›</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="brand footer-brand"  aria-label="SierraWork home">
+          <img class="brand-logo" src="Job Listing-images/Logo 1.png" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">Sierra<span>Work</span></span>
+            <span class="brand-tagline">Verified Opportunities for a Brighter Future</span>
+          </span>
+        </a>
+
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Facebook"><img src="Job Listing-images/dashicons_facebook-alt.png" alt=""></a>
+          <a href="#" aria-label="LinkedIn"><img src="Job Listing-images/basil_linkedin-solid.png" alt=""></a>
+          <a href="#" aria-label="X"><img src="Job Listing-images/bi_twitter-x.png" alt=""></a>
+          <a href="#" aria-label="YouTube"><img src="Job Listing-images/akar-icons_youtube-fill.png" alt=""></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 SierraWork. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="job-dialog" id="job-dialog">
+    <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+    <p class="dialog-eyebrow">Verified opportunity</p>
+    <h2 id="dialog-title">Opportunity details</h2>
+    <p>For application instructions, visit the employer’s official website or contact their recruitment team.</p>
+    <button class="dialog-ok" type="button">Got it</button>
+  </dialog>
+</body>
+</html>
