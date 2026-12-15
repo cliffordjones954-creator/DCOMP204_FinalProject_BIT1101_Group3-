@@ -14,6 +14,12 @@
   box-sizing: border-box;
 }
 
+/* FIX: makes the JS filters work. Without this, display: grid on
+   .job-card overrides the hidden attribute and cards never disappear. */
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
 }
