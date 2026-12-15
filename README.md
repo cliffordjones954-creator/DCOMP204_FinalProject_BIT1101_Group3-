@@ -92,7 +92,7 @@ The design process involved planning the website structure, developing page layo
 | CSS3            | Styling, layouts and responsiveness      |
 | JavaScript      | Interactive functionality                |
 | Bootstrap Icons | Interface icons                          |
-| Formspree       | Contact form submissions                 |
+| Email.JS        | Contact form submissions                 |
 | Figma           | UI/UX design and prototyping             |
 | Git             | Version control                          |
 | GitHub          | Source code management and collaboration |
