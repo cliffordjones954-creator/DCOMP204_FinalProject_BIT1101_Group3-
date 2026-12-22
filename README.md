@@ -214,4 +214,3 @@ See the [LICENSE](LICENSE) file for more information.
 
 ---
 
-\<p align="center">   \<strong>SierraWork 🇸🇱\</strong>\<br>   Connecting Talent with Opportunities. \</p>
