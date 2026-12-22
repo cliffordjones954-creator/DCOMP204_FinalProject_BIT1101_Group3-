@@ -202,7 +202,7 @@ SierraWork aims to contribute to a future where students, graduates, and job see
 
 **Built with purpose. Designed for opportunity. Made for Sierra Leone. 🇸🇱**
 
-# Note that all Jobs that are posted on this website are for demonstrative purposes only
+**Note that all Jobs that are posted on this website are for demonstrative purposes only**
 
 ---
 
