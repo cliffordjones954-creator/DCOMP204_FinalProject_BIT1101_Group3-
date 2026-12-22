@@ -202,6 +202,8 @@ SierraWork aims to contribute to a future where students, graduates, and job see
 
 **Built with purpose. Designed for opportunity. Made for Sierra Leone. 🇸🇱**
 
+# Note that all Jobs that are posted on this website are for demonstrative purposes only
+
 ---
 
 ## 📜 License
@@ -211,9 +213,5 @@ This project is licensed under the **MIT License**.
 You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions of the license.
 
 See the [LICENSE](LICENSE) file for more information.
-
----
-
-# Note that all Jobs that are posted on this website are for demonstrative purposes only
 
 ---
